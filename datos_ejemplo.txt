@@ -1,0 +1,3 @@
+Este es un ejemplo de texto.
+Segunda línea del archivo.
+Tercera línea de prueba.
